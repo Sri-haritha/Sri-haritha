@@ -1,16 +1,45 @@
-## Hi there 👋
+Hi, I'm Sriharitha! 👋
 
-<!--
-**Sri-haritha/Sri-haritha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MCA Student | Aspiring Full Stack Developer
 
-Here are some ideas to get you started:
+I'm an MCA student passionate about building web applications and exploring new technologies. I enjoy learning programming, developing projects, and solving real-world problems through technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Technical Skills
+
+- Programming Languages: Java, Python
+- Web Technologies: HTML, CSS, JavaScript
+- Database: SQL, DBMS
+- Tools: Git, GitHub, VS Code
+
+🌱 Currently Learning
+
+- Full Stack Development
+- Advanced Python
+- Web Development
+- Database Management
+- Data Structures and Algorithms
+
+🚀 Projects
+
+- Student Performance Analysis using Python
+- Web Development Projects
+- Personal Portfolio Website
+
+🎯 Career Goal
+
+To become a skilled Full Stack Developer and build innovative, user-friendly applications.
+
+💡 Interests
+
+- Full Stack Development
+- Software Development
+- Problem Solving
+- Learning New Technologies
+
+📫 Connect With Me
+
+- GitHub: "Sri-haritha" (https://github.com/Sri-haritha)
+
+---
+
+⭐ Always learning, always growing!
