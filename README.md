@@ -5,7 +5,7 @@
 
 # Hi 👋, I'm Sriharitha
 
-### MCA Student | Aspiring Full Stack Developer
+### MCA Student | Aspiring Full Stack Developer | Full Stack Development Enthusiast
 
 *Passionate about coding, building web applications, and exploring new technologies.*
 
@@ -18,11 +18,13 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 MCA Student
-- 💻 Interested in Full Stack Development
-- 🌱 Continuously learning and improving my programming skills.
-- 🚀 Interested in building practical projects and solving real-world problems.
-- 💡 Enjoy exploring new technologies and creative ideas.
+
+- 🎓 Pursuing Master of Computer Applications (MCA).
+- 🌐 Exploring the world of Web Development and Full Stack Technologies.
+- 💻 Interested in creating responsive and user-friendly web applications.
+- 🧩 Enjoy turning ideas into practical digital solutions.
+- 🚀 Always curious to learn new technologies and improve my technical skills.
+- 🌱 Focused on growing as a developer through continuous learning and hands-on projects.
 - 📍 Tamil Nadu, India
 
 ---
