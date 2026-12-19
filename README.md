@@ -1,59 +1,120 @@
-<h1 align="center">Hi 👋, I'm Sriharitha</h1>
 
-<h3 align="center">MCA Student | Aspiring Full Stack Developer</h3>
+<div align="center">
 
-<p align="center">
-  Passionate about programming, web development, and exploring new technologies.
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Sriharitha&fontSize=55&fontAlignY=35&animation=fadeIn&fontColor=ffffff" width="100%"/>
+
+# Hi 👋, I'm Sriharitha
+
+### MCA Student | Aspiring Full Stack Developer
+
+*Passionate about coding, building web applications, and exploring new technologies.*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sriharitha-k-7ba97b298/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/Sri-haritha)
+
+</div>
 
 ---
 
-### 👩‍💻 About Me
+## 👩‍💻 About Me
 
 - 🎓 MCA Student
 - 💻 Interested in Full Stack Development
-- 🌱 Currently learning new technologies and improving my coding skills.
-- 🚀 Love building projects and solving real-world problems.
+- 🌱 Continuously learning and improving my programming skills.
+- 🚀 Interested in building practical projects and solving real-world problems.
+- 💡 Enjoy exploring new technologies and creative ideas.
 - 📍 Tamil Nadu, India
-
-### 🛠️ Technical Skills
-
-**Programming Languages**
-
-Java | Python | JavaScript
-
-**Web Technologies**
-
-HTML | CSS | JavaScript
-
-**Database**
-
-MySQL | SQL
-
-**Tools**
-
-Git | GitHub | VS Code
-
-### 📂 Featured Projects
-
-- 🎓 Student Performance Analysis
-- 🌐 Personal Portfolio Website
-- 💻 Student Management System
-
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sri-haritha&show_icons=true&theme=tokyonight" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sri-haritha&layout=compact&theme=tokyonight" height="160"/>
-</p>
-
-### 🤝 Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/sriharitha-k-7ba97b298/
-- GitHub: https://github.com/Sri-haritha
 
 ---
 
-<p align="center">
-  ✨ Learning | Building | Growing ✨
+## 🛠️ Technical Skills
+
+### 💻 Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,js" />
 </p>
+
+### 🌐 Web Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css" />
+</p>
+
+### 🗄️ Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql" />
+</p>
+
+### 🔧 Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+---
+
+## 🌱 Currently Learning
+
+- Full Stack Development
+- Advanced Python
+- Web Application Development
+- Problem Solving
+
+---
+
+## 📂 Featured Projects
+
+### 🎓 Student Performance Analysis
+Data analysis project focused on exploring and understanding student performance using Python.
+
+### 🌐 Personal Portfolio Website
+A personal website showcasing my profile, skills, and projects.
+
+### 💻 Student Management System
+A beginner-friendly project focused on student information management.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Sri-haritha&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sri-haritha&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+
+</div>
+
+---
+
+## 🔥 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sri-haritha&theme=tokyo-night&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/sriharitha-k-7ba97b298/">
+<img src="https://img.shields.io/badge/LinkedIn-Sriharitha-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://github.com/Sri-haritha">
+<img src="https://img.shields.io/badge/GitHub-Sriharitha-black?style=for-the-badge&logo=github"/>
+</a>
+
+<br><br>
+
+### ✨ Learning | Building | Growing ✨
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>
+
+</div>
