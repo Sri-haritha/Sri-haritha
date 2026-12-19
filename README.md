@@ -68,14 +68,15 @@
 
 ## 📂 Featured Projects
 
+
 ### 🎓 Student Performance Analysis
-Data analysis project focused on exploring and understanding student performance using Python.
+- Analyzed student academic performance using Python.
+- Used Pandas for data analysis and Matplotlib for visualizations.
+- Explored study time, absences, and final grades.
 
 ### 🌐 Personal Portfolio Website
-A personal website showcasing my profile, skills, and projects.
-
-### 💻 Student Management System
-A beginner-friendly project focused on student information management.
+- Developed a personal portfolio to showcase my profile, technical skills, and projects.
+- Designed a simple and responsive layout using HTML and CSS.
 
 ---
 
