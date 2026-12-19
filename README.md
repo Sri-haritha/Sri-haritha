@@ -92,16 +92,6 @@
 
 ---
 
-## 🔥 Contribution Activity
-
-<div align="center">
-  
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sri-haritha&theme=tokyo-night" width="100%"/>
-
-</div>
-
----
-
 ## 🤝 Let's Connect
 
 <div align="center">
