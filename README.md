@@ -1,45 +1,59 @@
-Hi, I'm Sriharitha! 👋
+<h1 align="center">Hi 👋, I'm Sriharitha</h1>
 
-MCA Student | Aspiring Full Stack Developer
+<h3 align="center">MCA Student | Aspiring Full Stack Developer</h3>
 
-I'm an MCA student passionate about building web applications and exploring new technologies. I enjoy learning programming, developing projects, and solving real-world problems through technology.
-
-💻 Technical Skills
-
-- Programming Languages: Java, Python
-- Web Technologies: HTML, CSS, JavaScript
-- Database: SQL, DBMS
-- Tools: Git, GitHub, VS Code
-
-🌱 Currently Learning
-
-- Full Stack Development
-- Advanced Python
-- Web Development
-- Database Management
-- Data Structures and Algorithms
-
-🚀 Projects
-
-- Student Performance Analysis using Python
-- Web Development Projects
-- Personal Portfolio Website
-
-🎯 Career Goal
-
-To become a skilled Full Stack Developer and build innovative, user-friendly applications.
-
-💡 Interests
-
-- Full Stack Development
-- Software Development
-- Problem Solving
-- Learning New Technologies
-
-📫 Connect With Me
-
-- GitHub: "Sri-haritha" (https://github.com/Sri-haritha)
+<p align="center">
+  Passionate about programming, web development, and exploring new technologies.
+</p>
 
 ---
 
-⭐ Always learning, always growing!
+### 👩‍💻 About Me
+
+- 🎓 MCA Student
+- 💻 Interested in Full Stack Development
+- 🌱 Currently learning new technologies and improving my coding skills.
+- 🚀 Love building projects and solving real-world problems.
+- 📍 Tamil Nadu, India
+
+### 🛠️ Technical Skills
+
+**Programming Languages**
+
+Java | Python | JavaScript
+
+**Web Technologies**
+
+HTML | CSS | JavaScript
+
+**Database**
+
+MySQL | SQL
+
+**Tools**
+
+Git | GitHub | VS Code
+
+### 📂 Featured Projects
+
+- 🎓 Student Performance Analysis
+- 🌐 Personal Portfolio Website
+- 💻 Student Management System
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Sri-haritha&show_icons=true&theme=tokyonight" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sri-haritha&layout=compact&theme=tokyonight" height="160"/>
+</p>
+
+### 🤝 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/sriharitha-k-7ba97b298/
+- GitHub: https://github.com/Sri-haritha
+
+---
+
+<p align="center">
+  ✨ Learning | Building | Growing ✨
+</p>
